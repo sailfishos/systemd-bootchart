@@ -1,5 +1,5 @@
 Name:           systemd-bootchart
-Version:        233
+Version:        235
 Release:        1
 Summary:        Boot performance graphing tool
 License:        GPLv2+ and LGPLv2+
